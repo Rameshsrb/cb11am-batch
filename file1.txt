@@ -1,0 +1,12 @@
+ Volume in drive D is New Volume
+ Volume Serial Number is 763E-F765
+
+ Directory of D:\Devops-Mng-Batch\git-pratice\cb11am-batch
+
+04/03/2026  11:49 PM    <DIR>          .
+04/03/2026  09:37 PM    <DIR>          ..
+04/03/2026  11:49 PM                 0 file1.txt
+04/03/2026  09:37 PM    <DIR>          pratice-commds
+04/03/2026  09:37 PM    <DIR>          pratice-git
+               1 File(s)              0 bytes
+               4 Dir(s)  105,450,254,336 bytes free
